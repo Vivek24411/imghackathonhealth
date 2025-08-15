@@ -1,0 +1,92 @@
+[
+  {
+    "date": "2025-01-10",
+    "event": "First diagnostic test",
+    "reason": "Establish BP, cholesterol, and inflammation baseline.",
+    "chatSnippet": "Dr. Warren: Diagnostic test booked for Jan 10. Will check BP patterns, cholesterol, kidney, liver, and inflammatory markers."
+  },
+  {
+    "date": "2025-01-13",
+    "event": "Start diet & cardio plan",
+    "reason": "High BP and LDL levels.",
+    "chatSnippet": "Carla: Let's reduce sodium, increase leafy greens, and add daily beetroot juice. Rachel: Start light cardio 3x/week, Zone 2 heart rate."
+  },
+  {
+    "date": "2025-02-12",
+    "event": "Shorten workouts during travel",
+    "reason": "Missed sessions due to long meetings.",
+    "chatSnippet": "Neel: We'll adapt your plan to 20-min AM workouts so travel doesn't break consistency."
+  },
+  {
+    "date": "2025-03-08",
+    "event": "First 3-month test",
+    "reason": "Track progress — BP & LDL improved.",
+    "chatSnippet": "Dr. Warren: BP 132/88, LDL improved by 5%, inflammation down."
+  },
+  {
+    "date": "2025-03-09",
+    "event": "Add omega-3 supplement",
+    "reason": "Further lower LDL.",
+    "chatSnippet": "Carla: Let's add omega-3 supplement to target LDL further."
+  },
+  {
+    "date": "2025-03-15",
+    "event": "Start moderate strength training",
+    "reason": "Test shows improvement, ready for higher load.",
+    "chatSnippet": "Rachel: You're ready for moderate strength training 2x/week — will help with BP control."
+  },
+  {
+    "date": "2025-04-03",
+    "event": "Simplify workouts",
+    "reason": "Motivation dip from heavy travel.",
+    "chatSnippet": "Neel: We'll cut the plan into 'minimum viable workouts' — goal is consistency, not perfection."
+  },
+  {
+    "date": "2025-05-02",
+    "event": "Upgrade to Oura Ring",
+    "reason": "Better sleep tracking.",
+    "chatSnippet": "Advik: Suggest upgrading to Oura Ring for better sleep tracking — Garmin misses some rest data."
+  },
+  {
+    "date": "2025-05-10",
+    "event": "Cut caffeine after 2 PM",
+    "reason": "Oura data shows late caffeine harming sleep.",
+    "chatSnippet": "Carla: Oura shows late caffeine affecting sleep → cut coffee after 2 PM."
+  },
+  {
+    "date": "2025-06-03",
+    "event": "Switch to upper-body focus",
+    "reason": "Hamstring injury.",
+    "chatSnippet": "Rachel: Switch to upper-body & core training for 2 weeks."
+  },
+  {
+    "date": "2025-06-18",
+    "event": "Return to light jogging",
+    "reason": "Injury recovery.",
+    "chatSnippet": "Rachel: Cleared for light jogging. Gradually rebuild to normal plan."
+  },
+  {
+    "date": "2025-07-08",
+    "event": "Second 3-month test",
+    "reason": "BP & LDL targets hit.",
+    "chatSnippet": "Dr. Warren: BP 124/82, LDL down 12% from start, inflammation normal."
+  },
+  {
+    "date": "2025-07-15",
+    "event": "Add HIIT session",
+    "reason": "Boost vascular health.",
+    "chatSnippet": "Advik: Let's add 1 HIIT session/week — will help vascular flexibility."
+  },
+  {
+    "date": "2025-08-07",
+    "event": "Final review",
+    "reason": "BP optimal, LDL improved.",
+    "chatSnippet": "Dr. Warren: Final review — BP 122/80 average, LDL within optimal range."
+  },
+  {
+    "date": "2025-08-10",
+    "event": "Sustain plan created",
+    "reason": "Maintain results long-term.",
+    "chatSnippet": "Neel: We'll create a 'sustain plan' so results stick."
+  }
+]

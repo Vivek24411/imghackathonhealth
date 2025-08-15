@@ -1,0 +1,49 @@
+[
+  { "id": 1, "date": "2025-01-05", "sender": "Rohan", "role": "Member", "message": "Just signed up. Want to prevent heart issues — family history is bad. BP was 138/92 last week." },
+  { "id": 2, "date": "2025-01-05", "sender": "Ruby", "role": "Concierge", "message": "Welcome Rohan! We'll start with a full diagnostic panel and lifestyle consultation." },
+  { "id": 3, "date": "2025-01-06", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "Diagnostic test booked for Jan 10. Will check BP patterns, cholesterol, kidney, liver, and inflammatory markers." },
+  { "id": 4, "date": "2025-01-12", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "Results in — LDL slightly high, BP average 135/90. We'll work on lowering both over 6 months." },
+  { "id": 5, "date": "2025-01-13", "sender": "Carla", "role": "Nutritionist", "message": "Let's reduce sodium, increase leafy greens, and add daily beetroot juice." },
+  { "id": 6, "date": "2025-01-15", "sender": "Rachel", "role": "Physiotherapist", "message": "Start light cardio 3x/week, Zone 2 heart rate." },
+  { "id": 7, "date": "2025-01-16", "sender": "Advik", "role": "Performance Scientist", "message": "Wear Garmin + enable BP monitoring mode. Will track trends." },
+
+  { "id": 8, "date": "2025-02-02", "sender": "Rohan", "role": "Member", "message": "Traveling to London. How do I keep workouts on track?" },
+  { "id": 9, "date": "2025-02-02", "sender": "Rachel", "role": "Physiotherapist", "message": "I'll send a hotel-room workout — no equipment needed." },
+  { "id": 10, "date": "2025-02-05", "sender": "Advik", "role": "Performance Scientist", "message": "BP averaged 140/92 last week — possible travel stress + low sleep. Suggest short meditation after meetings." },
+  { "id": 11, "date": "2025-02-10", "sender": "Rohan", "role": "Member", "message": "Missed 3 workouts — meetings ran late." },
+  { "id": 12, "date": "2025-02-12", "sender": "Neel", "role": "Concierge Lead", "message": "We'll adapt your plan to 20-min AM workouts so travel doesn't break consistency." },
+
+  { "id": 13, "date": "2025-03-08", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "3-month test panel done — BP 132/88, LDL improved by 5%, inflammation down." },
+  { "id": 14, "date": "2025-03-09", "sender": "Carla", "role": "Nutritionist", "message": "Great start! Let's add omega-3 supplement to target LDL further." },
+  { "id": 15, "date": "2025-03-10", "sender": "Rohan", "role": "Member", "message": "Fine, order it." },
+  { "id": 16, "date": "2025-03-15", "sender": "Rachel", "role": "Physiotherapist", "message": "You're ready for moderate strength training 2x/week — will help with BP control." },
+  { "id": 17, "date": "2025-03-20", "sender": "Advik", "role": "Performance Scientist", "message": "Garmin shows HRV improving — likely from better sleep + workouts." },
+
+  { "id": 18, "date": "2025-04-03", "sender": "Rohan", "role": "Member", "message": "Honestly, I'm losing motivation. Too much travel this month." },
+  { "id": 19, "date": "2025-04-03", "sender": "Neel", "role": "Concierge Lead", "message": "We'll cut the plan into 'minimum viable workouts' — goal is consistency, not perfection." },
+  { "id": 20, "date": "2025-04-08", "sender": "Carla", "role": "Nutritionist", "message": "Replace heavy dinners with lighter meals when dining out — will help BP & sleep." },
+  { "id": 21, "date": "2025-04-15", "sender": "Rachel", "role": "Physiotherapist", "message": "Quick 5-min mobility routine sent for between meetings." },
+  { "id": 22, "date": "2025-04-20", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "Travel BP readings are creeping up again — stress management is key. Suggest evening wind-down routine." },
+
+  { "id": 23, "date": "2025-05-02", "sender": "Advik", "role": "Performance Scientist", "message": "Suggest upgrading to Oura Ring for better sleep tracking — Garmin misses some rest data." },
+  { "id": 24, "date": "2025-05-05", "sender": "Rohan", "role": "Member", "message": "Ordered." },
+  { "id": 25, "date": "2025-05-10", "sender": "Carla", "role": "Nutritionist", "message": "Oura shows late caffeine affecting sleep → cut coffee after 2 PM." },
+  { "id": 26, "date": "2025-05-15", "sender": "Rohan", "role": "Member", "message": "Sleep score up 10 points after 1 week of change." },
+  { "id": 27, "date": "2025-05-20", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "Keep this up — BP 126/84 average now." },
+
+  { "id": 28, "date": "2025-06-03", "sender": "Rohan", "role": "Member", "message": "Pulled hamstring during run." },
+  { "id": 29, "date": "2025-06-03", "sender": "Rachel", "role": "Physiotherapist", "message": "Switch to upper-body & core training for 2 weeks." },
+  { "id": 30, "date": "2025-06-05", "sender": "Advik", "role": "Performance Scientist", "message": "HRV dropped — likely from injury stress. Keep intensity low." },
+  { "id": 31, "date": "2025-06-18", "sender": "Rachel", "role": "Physiotherapist", "message": "Cleared for light jogging. Gradually rebuild to normal plan." },
+
+  { "id": 32, "date": "2025-07-08", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "Test results — BP 124/82, LDL down 12% from start. Inflammation normal." },
+  { "id": 33, "date": "2025-07-09", "sender": "Neel", "role": "Concierge Lead", "message": "You've hit our Phase 1 target — now we aim for long-term maintenance." },
+  { "id": 34, "date": "2025-07-10", "sender": "Carla", "role": "Nutritionist", "message": "Introduce occasional high-nitrate foods to keep BP healthy." },
+  { "id": 35, "date": "2025-07-15", "sender": "Advik", "role": "Performance Scientist", "message": "Let's add 1 HIIT session/week — will help vascular flexibility." },
+
+  { "id": 36, "date": "2025-08-05", "sender": "Rohan", "role": "Member", "message": "Feeling much better than Jan." },
+  { "id": 37, "date": "2025-08-07", "sender": "Dr. Warren", "role": "Medical Strategist", "message": "Final review — BP 122/80 average, LDL within optimal range." },
+  { "id": 38, "date": "2025-08-08", "sender": "Neel", "role": "Concierge Lead", "message": "We'll create a 'sustain plan' so results stick." },
+  { "id": 39, "date": "2025-08-10", "sender": "Carla", "role": "Nutritionist", "message": "Keep omega-3 & low-sodium approach." },
+  { "id": 40, "date": "2025-08-12", "sender": "Rachel", "role": "Physiotherapist", "message": "Maintain 3 workouts/week, adjust if travel ramps up." }
+]
